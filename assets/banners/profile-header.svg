@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 62" width="680" height="62" role="img" aria-labelledby="title">
+  <title id="title">Scalable backends, multi-tenant SaaS, AI and LLM integrations</title>
+  <defs>
+    <linearGradient id="panel">
+      <stop stop-color="#10182b"/>
+      <stop offset="1" stop-color="#232043"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .cursor { animation: pulse 1.2s ease-in-out 4 alternate; }
+    @keyframes pulse { from { opacity: 1 } to { opacity: .25 } }
+    @media (prefers-reduced-motion: reduce) { .cursor { animation: none } }
+  </style>
+  <rect x="1" y="1" width="678" height="60" rx="14" fill="url(#panel)" stroke="#43476a"/>
+  <path d="m37 24 8 7-8 7" stroke="#a4bcff" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="340" y="38" text-anchor="middle" fill="#edf0ff" font-size="22" font-family="ui-monospace, monospace">Backends · Multi-tenant SaaS · LLMs</text>
+  <rect class="cursor" x="630" y="24" width="9" height="14" rx="2" fill="#b3a2ff"/>
+</svg>
